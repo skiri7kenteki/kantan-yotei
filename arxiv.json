@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-01",
-  "fetchedAt": "2026-12-01T21:49:26+00:00",
-  "newCount": 145,
+  "date": "2026-12-02",
+  "fetchedAt": "2026-12-02T21:51:00+00:00",
+  "newCount": 101,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Robustness of network quantum steering under Hawking effect",
-      "url": "https://arxiv.org/abs/2611.38048",
-      "authors": "Wen-Mei Li, Jianbo Lu ほか"
+      "title": "Entropic uncertainty for three, four and five bases of the Brierley-Weigert-Bengtsson family in dimension four",
+      "url": "https://arxiv.org/abs/2612.00039",
+      "authors": "Stefano Scacchetti"
     },
     {
-      "title": "Spectral rigidity beyond Braak's conjecture in the quantum Rabi model",
-      "url": "https://arxiv.org/abs/2611.38075",
-      "authors": "Murray T. Batchelor, Zi-Min Li"
+      "title": "Photonic implementation of the coexistence between Hardy nonlocality and KCBS contextuality enabled by local compatibility",
+      "url": "https://arxiv.org/abs/2612.00049",
+      "authors": "Haoran He, Dongkai Zhang ほか"
     },
     {
-      "title": "Multi-species MCTDHF for gate simulations in multi-qubit hardware",
-      "url": "https://arxiv.org/abs/2611.38126",
-      "authors": "Oskar Leinonen"
+      "title": "Conditional detection times are local observables in quantum field theory",
+      "url": "https://arxiv.org/abs/2612.00097",
+      "authors": "Robin Simmons"
     },
     {
-      "title": "Millimetre-scale experiments can test the quantum nature of spacetime",
-      "url": "https://arxiv.org/abs/2611.38148",
-      "authors": "Lorenzo Braccini, Emanuele Panella ほか"
+      "title": "Depth-3 volume-law entanglement in many-body dynamics on graphs",
+      "url": "https://arxiv.org/abs/2612.00128",
+      "authors": "Laura Shou, Amit Vikram"
     },
     {
-      "title": "Persistent Nonlocal Magic Revivals from Entanglement-Spectrum Broadening",
-      "url": "https://arxiv.org/abs/2611.38179",
-      "authors": "Lv Zhang, Tian-Ren Jin ほか"
+      "title": "Probing Rydberg-state energy shifts beyond the standard quantum limit using a one-step entanglement protocol",
+      "url": "https://arxiv.org/abs/2612.00139",
+      "authors": "Philip Kitson, Ian Iucker ほか"
     },
     {
-      "title": "Toward Universal Fault-Tolerant Quantum Computation with the Self-Correcting 6D 2-Form $\\mathbb{CP}^3$ Code",
-      "url": "https://arxiv.org/abs/2611.38233",
-      "authors": "Po-Shen Hsin, Ryohei Kobayashi ほか"
+      "title": "Trace distance as the unique extension of total variation distance",
+      "url": "https://arxiv.org/abs/2612.00150",
+      "authors": "Bartosz Regula"
     },
     {
-      "title": "The continuous variable Clifford hierarchy",
-      "url": "https://arxiv.org/abs/2611.38284",
-      "authors": "Thomas Admiral, Jason Crann"
+      "title": "Hydrodynamics of measurement records",
+      "url": "https://arxiv.org/abs/2612.00186",
+      "authors": "Sreemayee Aditya, Karim Chahine ほか"
     },
     {
-      "title": "High-Q Superconducting Quarter-Wave Resonator for Cavity Levitodynamics",
-      "url": "https://arxiv.org/abs/2611.38326",
-      "authors": "Nabin Raut, Uttar Pudasaini ほか"
+      "title": "CXL Is All You Need for Real-Time Quantum Error Correction",
+      "url": "https://arxiv.org/abs/2612.00193",
+      "authors": "Emmanouil Giortamis, Nicol\\`o Carpentieri ほか"
     },
     {
-      "title": "Separating State Dependence from Noncommutativity in Quantum Uncertainty Relations",
-      "url": "https://arxiv.org/abs/2611.38371",
-      "authors": "Haruki Yamashita, Kenta Koshihara ほか"
+      "title": "Theory of Randomized Block Encoding",
+      "url": "https://arxiv.org/abs/2612.00219",
+      "authors": "Shintaro Ae, Yuki Koizumi ほか"
     },
     {
-      "title": "Threshold quantum state tomography of two-qubit polarization-entangled photons generated via type-0 SPDC",
-      "url": "https://arxiv.org/abs/2611.38416",
-      "authors": "Vikas Tanwar, Gayatri Thik ほか"
+      "title": "Full characterization of classicality in minimal no-input causal network: A noise-robust witness",
+      "url": "https://arxiv.org/abs/2612.00261",
+      "authors": "Saurabh Sihag, Partha Patra ほか"
     }
   ]
 }
