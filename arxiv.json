@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T21:45:49+00:00",
-  "newCount": 63,
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T20:42:27+00:00",
+  "newCount": 79,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
-      "url": "https://arxiv.org/abs/2612.02535",
-      "authors": "Dean Brand, Jiechen Chen ほか"
+      "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
+      "url": "https://arxiv.org/abs/2612.04400",
+      "authors": "Tatum Middleton"
     },
     {
-      "title": "TM photonic crystal cavities in silicon-carbide-on-insulator with engineered outcoupling for remote entanglement",
-      "url": "https://arxiv.org/abs/2612.02583",
-      "authors": "G. M. Timmer, L. J. Feije ほか"
+      "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
+      "url": "https://arxiv.org/abs/2612.04479",
+      "authors": "Raghav G. Jha, Jaber I. Taher ほか"
     },
     {
-      "title": "Solving quench dynamics one sweep at a time: an efficient algorithm for computing expectation values",
-      "url": "https://arxiv.org/abs/2612.02594",
-      "authors": "Stefano Carignano, Jacopo De Nardis ほか"
+      "title": "Strain Tuning of Diamond Group-IV Color Centers Coherently Coupled to Nanophotonic Cavities",
+      "url": "https://arxiv.org/abs/2612.04484",
+      "authors": "Leonardo G. C. Wienhoven, Leanne Oosterlaan ほか"
     },
     {
-      "title": "Comment on \"$L$ Entropy: A New Genuine Multipartite Entanglement Measure''",
-      "url": "https://arxiv.org/abs/2612.02612",
-      "authors": "Masoud Gharahi"
+      "title": "Quantum metrology with states adaptively driven out of equilibrium",
+      "url": "https://arxiv.org/abs/2612.04505",
+      "authors": "Takanao Ishii, Hari Kumar Yadalam ほか"
     },
     {
-      "title": "Nested resource theories of entanglement and fermionic non-gaussianity",
-      "url": "https://arxiv.org/abs/2612.02613",
-      "authors": "N. Gigena, N. L. Diaz ほか"
+      "title": "A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet",
+      "url": "https://arxiv.org/abs/2612.04508",
+      "authors": "Matt Shmukler, Mulundano Machiya ほか"
     },
     {
-      "title": "Frozen modes and instance-dependent lower bounds for Hamiltonian learning from Gibbs states",
-      "url": "https://arxiv.org/abs/2612.02620",
-      "authors": "Tohid Farajollahpour"
+      "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
+      "url": "https://arxiv.org/abs/2612.04514",
+      "authors": "Andrew Jreissaty, Tommaso Bonaccorsi ほか"
     },
     {
-      "title": "Adaptive Quantum Kernels for Small-Data Classification",
-      "url": "https://arxiv.org/abs/2612.02666",
-      "authors": "Dario Melegari, Alessandro Verri ほか"
+      "title": "Determinism, superdeterminism, and measurement independence in Bell-type setups",
+      "url": "https://arxiv.org/abs/2612.04518",
+      "authors": "Francesco Giacosa"
     },
     {
-      "title": "Strain susceptibility of vanadium in silicon carbide",
-      "url": "https://arxiv.org/abs/2612.02669",
-      "authors": "Christina Wicker, Nolan Bitner ほか"
+      "title": "Large scale variational preparation of MPS with optimal depth scaling in correlation length",
+      "url": "https://arxiv.org/abs/2612.04521",
+      "authors": "Riccardo Cioli, David Aram Korbany"
     },
     {
-      "title": "Decoherence of a molecule in an optical cavity through numerically exact methods",
-      "url": "https://arxiv.org/abs/2612.02759",
-      "authors": "Ignacio Gustin, Xinxian Chen ほか"
+      "title": "Minimum Presentations of Real and Complex Clifford Operators",
+      "url": "https://arxiv.org/abs/2612.04550",
+      "authors": "Justin Makary"
     },
     {
-      "title": "Cluster truncated Wigner approximation for open quantum spin systems",
-      "url": "https://arxiv.org/abs/2612.02819",
-      "authors": "Javad Vahedi, Martin G\\\"arttner"
+      "title": "Noise-induced quantum advantage in nonlinear differential equations",
+      "url": "https://arxiv.org/abs/2612.04638",
+      "authors": "Sergey Bravyi, Adam Byrne ほか"
     }
   ]
 }
