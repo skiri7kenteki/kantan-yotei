@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-04",
-  "fetchedAt": "2026-12-04T20:42:27+00:00",
-  "newCount": 79,
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T20:48:47+00:00",
+  "newCount": 77,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
-      "url": "https://arxiv.org/abs/2612.04400",
-      "authors": "Tatum Middleton"
+      "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
+      "url": "https://arxiv.org/abs/2612.06325",
+      "authors": "Zihe Zhou, Chun Hei Michael Shiu ほか"
     },
     {
-      "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
-      "url": "https://arxiv.org/abs/2612.04479",
-      "authors": "Raghav G. Jha, Jaber I. Taher ほか"
+      "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
+      "url": "https://arxiv.org/abs/2612.06400",
+      "authors": "Nicholas Agia"
     },
     {
-      "title": "Strain Tuning of Diamond Group-IV Color Centers Coherently Coupled to Nanophotonic Cavities",
-      "url": "https://arxiv.org/abs/2612.04484",
-      "authors": "Leonardo G. C. Wienhoven, Leanne Oosterlaan ほか"
+      "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
+      "url": "https://arxiv.org/abs/2612.06404",
+      "authors": "V Vijendran, Dax Enshan Koh ほか"
     },
     {
-      "title": "Quantum metrology with states adaptively driven out of equilibrium",
-      "url": "https://arxiv.org/abs/2612.04505",
-      "authors": "Takanao Ishii, Hari Kumar Yadalam ほか"
+      "title": "Maximum-Likelihood Quantum State Tomography via Riemannian Optimization",
+      "url": "https://arxiv.org/abs/2612.06411",
+      "authors": "Fabian M\\\"uller, Sebastian Murk ほか"
     },
     {
-      "title": "A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet",
-      "url": "https://arxiv.org/abs/2612.04508",
-      "authors": "Matt Shmukler, Mulundano Machiya ほか"
+      "title": "Controlled chiral state transfer in a three-photon Kerr parametric oscillator",
+      "url": "https://arxiv.org/abs/2612.06417",
+      "authors": "Bidhi Vijaywargia, Victor S. Batista ほか"
     },
     {
-      "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
-      "url": "https://arxiv.org/abs/2612.04514",
-      "authors": "Andrew Jreissaty, Tommaso Bonaccorsi ほか"
+      "title": "The One Half Threshold for Local Additivity of R\\'{e}nyi Output Entropy",
+      "url": "https://arxiv.org/abs/2612.06433",
+      "authors": "Sirui Yang, Gilad Gour"
     },
     {
-      "title": "Determinism, superdeterminism, and measurement independence in Bell-type setups",
-      "url": "https://arxiv.org/abs/2612.04518",
-      "authors": "Francesco Giacosa"
+      "title": "Circuit-dependent noise induces a non-variational bias in energy estimation on quantum computers",
+      "url": "https://arxiv.org/abs/2612.06436",
+      "authors": "Dustin R. Broderick, Qiaohong Wang ほか"
     },
     {
-      "title": "Large scale variational preparation of MPS with optimal depth scaling in correlation length",
-      "url": "https://arxiv.org/abs/2612.04521",
-      "authors": "Riccardo Cioli, David Aram Korbany"
+      "title": "Stochastic Decoding of Quantum LDPC Codes",
+      "url": "https://arxiv.org/abs/2612.06457",
+      "authors": "Zhengyu Cai, Marvin R\\\"ubenacke ほか"
     },
     {
-      "title": "Minimum Presentations of Real and Complex Clifford Operators",
-      "url": "https://arxiv.org/abs/2612.04550",
-      "authors": "Justin Makary"
+      "title": "Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality",
+      "url": "https://arxiv.org/abs/2612.06468",
+      "authors": "Itzhak Roditi"
     },
     {
-      "title": "Noise-induced quantum advantage in nonlinear differential equations",
-      "url": "https://arxiv.org/abs/2612.04638",
-      "authors": "Sergey Bravyi, Adam Byrne ほか"
+      "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
+      "url": "https://arxiv.org/abs/2612.06470",
+      "authors": "Alex H. Rubin, Pranta Saha ほか"
     }
   ]
 }
