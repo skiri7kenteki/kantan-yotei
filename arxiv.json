@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-07",
-  "fetchedAt": "2026-12-07T20:48:47+00:00",
-  "newCount": 77,
+  "date": "2026-12-08",
+  "fetchedAt": "2026-12-09T04:32:06+00:00",
+  "newCount": 118,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
-      "url": "https://arxiv.org/abs/2612.06325",
-      "authors": "Zihe Zhou, Chun Hei Michael Shiu ほか"
+      "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+      "url": "https://arxiv.org/abs/2612.08202",
+      "authors": "Zhenyu Cai, Tim Chan ほか"
     },
     {
-      "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
-      "url": "https://arxiv.org/abs/2612.06400",
-      "authors": "Nicholas Agia"
+      "title": "Interaction-protected entanglement",
+      "url": "https://arxiv.org/abs/2612.08212",
+      "authors": "Stanis\\l aw Sieniawski, Andrea Tononi ほか"
     },
     {
-      "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
-      "url": "https://arxiv.org/abs/2612.06404",
-      "authors": "V Vijendran, Dax Enshan Koh ほか"
+      "title": "Waveguide-integrated NbTiN single-photon detector with a 1.78 ns reset time at 532 nm",
+      "url": "https://arxiv.org/abs/2612.08214",
+      "authors": "Amir Targholizadeh, Saraswati Behera ほか"
     },
     {
-      "title": "Maximum-Likelihood Quantum State Tomography via Riemannian Optimization",
-      "url": "https://arxiv.org/abs/2612.06411",
-      "authors": "Fabian M\\\"uller, Sebastian Murk ほか"
+      "title": "Similar Correlations, Different Physics: Quantum Mixed Models and Optimal Quantum Predictions",
+      "url": "https://arxiv.org/abs/2612.08241",
+      "authors": "S. Alipour, I. Tittonen"
     },
     {
-      "title": "Controlled chiral state transfer in a three-photon Kerr parametric oscillator",
-      "url": "https://arxiv.org/abs/2612.06417",
-      "authors": "Bidhi Vijaywargia, Victor S. Batista ほか"
+      "title": "Wavefunctions for the two-dimensional quantum elliptical box",
+      "url": "https://arxiv.org/abs/2612.08257",
+      "authors": "Nishtha Tikalal, Richard A. Klemm"
     },
     {
-      "title": "The One Half Threshold for Local Additivity of R\\'{e}nyi Output Entropy",
-      "url": "https://arxiv.org/abs/2612.06433",
-      "authors": "Sirui Yang, Gilad Gour"
+      "title": "Robust single-shot parity measurement of a bosonic mode",
+      "url": "https://arxiv.org/abs/2612.08274",
+      "authors": "Joseph M. Ryan, Bahaa Harraz ほか"
     },
     {
-      "title": "Circuit-dependent noise induces a non-variational bias in energy estimation on quantum computers",
-      "url": "https://arxiv.org/abs/2612.06436",
-      "authors": "Dustin R. Broderick, Qiaohong Wang ほか"
+      "title": "Readout for a Guided Atom Interferometer in an Optical Cavity",
+      "url": "https://arxiv.org/abs/2612.08310",
+      "authors": "Stephen Taylor, Spencer E. Olson"
     },
     {
-      "title": "Stochastic Decoding of Quantum LDPC Codes",
-      "url": "https://arxiv.org/abs/2612.06457",
-      "authors": "Zhengyu Cai, Marvin R\\\"ubenacke ほか"
+      "title": "Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks",
+      "url": "https://arxiv.org/abs/2612.08366",
+      "authors": "Mahdi Salehi"
     },
     {
-      "title": "Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality",
-      "url": "https://arxiv.org/abs/2612.06468",
-      "authors": "Itzhak Roditi"
+      "title": "Long-time variational quantum simulation",
+      "url": "https://arxiv.org/abs/2612.08381",
+      "authors": "Andr\\'e J. Ferreira-Martins, Thiago O. Maciel ほか"
     },
     {
-      "title": "Counting Quantum Emitters by Spatial Number and Brightness Analysis",
-      "url": "https://arxiv.org/abs/2612.06470",
-      "authors": "Alex H. Rubin, Pranta Saha ほか"
+      "title": "Setting the orientation of a device-coupled silicon colour centre",
+      "url": "https://arxiv.org/abs/2612.08527",
+      "authors": "Michael Dobinson, Simon A. Meynell ほか"
     }
   ]
 }
