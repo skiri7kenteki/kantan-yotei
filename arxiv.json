@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-08",
-  "fetchedAt": "2026-12-09T04:32:06+00:00",
-  "newCount": 118,
+  "date": "2026-12-10",
+  "fetchedAt": "2026-12-10T08:42:44+00:00",
+  "newCount": 70,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
-      "url": "https://arxiv.org/abs/2612.08202",
-      "authors": "Zhenyu Cai, Tim Chan ほか"
+      "title": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+      "url": "https://arxiv.org/abs/2612.13799",
+      "authors": "Rafael Wagner, Elisabetta Girardi ほか"
     },
     {
-      "title": "Interaction-protected entanglement",
-      "url": "https://arxiv.org/abs/2612.08212",
-      "authors": "Stanis\\l aw Sieniawski, Andrea Tononi ほか"
+      "title": "Statistical Mechanics of One-Dimensional Long Range Quantum Systems: Complex Time Evolution and Transfer Operators",
+      "url": "https://arxiv.org/abs/2612.13803",
+      "authors": "Matteo Scandi, \\'Alvaro M. Alhambra"
     },
     {
-      "title": "Waveguide-integrated NbTiN single-photon detector with a 1.78 ns reset time at 532 nm",
-      "url": "https://arxiv.org/abs/2612.08214",
-      "authors": "Amir Targholizadeh, Saraswati Behera ほか"
+      "title": "Contextuality suffices for quantum computation with noncontextual ancillas",
+      "url": "https://arxiv.org/abs/2612.13818",
+      "authors": "Shiroman Prakash"
     },
     {
-      "title": "Similar Correlations, Different Physics: Quantum Mixed Models and Optimal Quantum Predictions",
-      "url": "https://arxiv.org/abs/2612.08241",
-      "authors": "S. Alipour, I. Tittonen"
+      "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts",
+      "url": "https://arxiv.org/abs/2612.13839",
+      "authors": "Danial Motlagh, Utkarsh Azad"
     },
     {
-      "title": "Wavefunctions for the two-dimensional quantum elliptical box",
-      "url": "https://arxiv.org/abs/2612.08257",
-      "authors": "Nishtha Tikalal, Richard A. Klemm"
+      "title": "Quantum Nature Import",
+      "url": "https://arxiv.org/abs/2612.13846",
+      "authors": "Shunji Matsuura, Yoji Kawamura ほか"
     },
     {
-      "title": "Robust single-shot parity measurement of a bosonic mode",
-      "url": "https://arxiv.org/abs/2612.08274",
-      "authors": "Joseph M. Ryan, Bahaa Harraz ほか"
+      "title": "Exact Entanglement Depth of Noisy GHZ States",
+      "url": "https://arxiv.org/abs/2612.13849",
+      "authors": "Liuke Lyu"
     },
     {
-      "title": "Readout for a Guided Atom Interferometer in an Optical Cavity",
-      "url": "https://arxiv.org/abs/2612.08310",
-      "authors": "Stephen Taylor, Spencer E. Olson"
+      "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
+      "url": "https://arxiv.org/abs/2612.13887",
+      "authors": "Alessandro Romancino"
     },
     {
-      "title": "Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks",
-      "url": "https://arxiv.org/abs/2612.08366",
-      "authors": "Mahdi Salehi"
+      "title": "Geometric Signatures of Nonclassicality in f-Coherent States",
+      "url": "https://arxiv.org/abs/2612.13903",
+      "authors": "Sanaz Mohammadi Almas"
     },
     {
-      "title": "Long-time variational quantum simulation",
-      "url": "https://arxiv.org/abs/2612.08381",
-      "authors": "Andr\\'e J. Ferreira-Martins, Thiago O. Maciel ほか"
+      "title": "Optical coherent population trapping in a silicon colour centre",
+      "url": "https://arxiv.org/abs/2612.13908",
+      "authors": "Nicholas Brunelle, Simon A. Meynell ほか"
     },
     {
-      "title": "Setting the orientation of a device-coupled silicon colour centre",
-      "url": "https://arxiv.org/abs/2612.08527",
-      "authors": "Michael Dobinson, Simon A. Meynell ほか"
+      "title": "Optimal preparation of W states by fractional revival on symmetric spin junctions",
+      "url": "https://arxiv.org/abs/2612.13912",
+      "authors": "Luc\\'ia Morey, Rafael I. Nepomechie ほか"
     }
   ]
 }
