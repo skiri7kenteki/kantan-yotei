@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-10",
-  "fetchedAt": "2026-12-10T08:42:44+00:00",
-  "newCount": 70,
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-11T09:57:45+00:00",
+  "newCount": 90,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
-      "url": "https://arxiv.org/abs/2612.13799",
-      "authors": "Rafael Wagner, Elisabetta Girardi ほか"
+      "title": "Scarring beyond periodic orbits in quasiperiodically driven many-body systems",
+      "url": "https://arxiv.org/abs/2612.15668",
+      "authors": "Harald Schmid, Bastien Lapierre"
     },
     {
-      "title": "Statistical Mechanics of One-Dimensional Long Range Quantum Systems: Complex Time Evolution and Transfer Operators",
-      "url": "https://arxiv.org/abs/2612.13803",
-      "authors": "Matteo Scandi, \\'Alvaro M. Alhambra"
+      "title": "Speed limits for coherent quantum learning",
+      "url": "https://arxiv.org/abs/2612.15679",
+      "authors": "Adam Weso{\\l}wski, Jens Eisert ほか"
     },
     {
-      "title": "Contextuality suffices for quantum computation with noncontextual ancillas",
-      "url": "https://arxiv.org/abs/2612.13818",
-      "authors": "Shiroman Prakash"
+      "title": "Programmable non-Hermitian relaxation in unitary circuits",
+      "url": "https://arxiv.org/abs/2612.15682",
+      "authors": "M. Buchhold"
     },
     {
-      "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts",
-      "url": "https://arxiv.org/abs/2612.13839",
-      "authors": "Danial Motlagh, Utkarsh Azad"
+      "title": "Quantum Channel Simulation With Unreliable Resources",
+      "url": "https://arxiv.org/abs/2612.15748",
+      "authors": "Husein Natur, Uzi Pereg"
     },
     {
-      "title": "Quantum Nature Import",
-      "url": "https://arxiv.org/abs/2612.13846",
-      "authors": "Shunji Matsuura, Yoji Kawamura ほか"
+      "title": "Performant Generative AI with Quantum Priors",
+      "url": "https://arxiv.org/abs/2612.15807",
+      "authors": "Ian Lu, J. Quetzalc\\'oatl Toledo-Mar\\'in ほか"
     },
     {
-      "title": "Exact Entanglement Depth of Noisy GHZ States",
-      "url": "https://arxiv.org/abs/2612.13849",
-      "authors": "Liuke Lyu"
+      "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+      "url": "https://arxiv.org/abs/2612.15889",
+      "authors": "Denis V. Kurlov, Anatoliy I. Lotkov ほか"
     },
     {
-      "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
-      "url": "https://arxiv.org/abs/2612.13887",
-      "authors": "Alessandro Romancino"
+      "title": "Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control",
+      "url": "https://arxiv.org/abs/2612.15901",
+      "authors": "J. P. Marceaux, Akel Hashim ほか"
     },
     {
-      "title": "Geometric Signatures of Nonclassicality in f-Coherent States",
-      "url": "https://arxiv.org/abs/2612.13903",
-      "authors": "Sanaz Mohammadi Almas"
+      "title": "Phantom-Vertex QAOA",
+      "url": "https://arxiv.org/abs/2612.15906",
+      "authors": "Jose Falla, Elijah Pelofske ほか"
     },
     {
-      "title": "Optical coherent population trapping in a silicon colour centre",
-      "url": "https://arxiv.org/abs/2612.13908",
-      "authors": "Nicholas Brunelle, Simon A. Meynell ほか"
+      "title": "The single-particle coherence witness in networks: exact classical bound and product-branch hierarchy",
+      "url": "https://arxiv.org/abs/2612.15921",
+      "authors": "Yang Xiang"
     },
     {
-      "title": "Optimal preparation of W states by fractional revival on symmetric spin junctions",
-      "url": "https://arxiv.org/abs/2612.13912",
-      "authors": "Luc\\'ia Morey, Rafael I. Nepomechie ほか"
+      "title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
+      "url": "https://arxiv.org/abs/2612.15922",
+      "authors": "Abhishek Shringi, Xiantao Li ほか"
     }
   ]
 }
