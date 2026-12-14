@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-11",
-  "fetchedAt": "2026-12-11T09:57:45+00:00",
-  "newCount": 90,
+  "date": "2026-12-14",
+  "fetchedAt": "2026-12-14T08:52:48+00:00",
+  "newCount": 71,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Scarring beyond periodic orbits in quasiperiodically driven many-body systems",
-      "url": "https://arxiv.org/abs/2612.15668",
-      "authors": "Harald Schmid, Bastien Lapierre"
+      "title": "Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix",
+      "url": "https://arxiv.org/abs/2612.17359",
+      "authors": "Avinava Dubey, Arijit Sehanobish ほか"
     },
     {
-      "title": "Speed limits for coherent quantum learning",
-      "url": "https://arxiv.org/abs/2612.15679",
-      "authors": "Adam Weso{\\l}wski, Jens Eisert ほか"
+      "title": "BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography",
+      "url": "https://arxiv.org/abs/2612.17362",
+      "authors": "Lu Wei, Yufeng Wang ほか"
     },
     {
-      "title": "Programmable non-Hermitian relaxation in unitary circuits",
-      "url": "https://arxiv.org/abs/2612.15682",
-      "authors": "M. Buchhold"
+      "title": "Pairing Quantum Algorithms with Hardware Platforms for Nonlinear Rotating Machinery",
+      "url": "https://arxiv.org/abs/2612.17406",
+      "authors": "Muhammad Umar, Nasren Azad ほか"
     },
     {
-      "title": "Quantum Channel Simulation With Unreliable Resources",
-      "url": "https://arxiv.org/abs/2612.15748",
-      "authors": "Husein Natur, Uzi Pereg"
+      "title": "Quantum Locally Repairable Codes from Bicycle Codes",
+      "url": "https://arxiv.org/abs/2612.17450",
+      "authors": "Ruipan Yang, Qiang Fu ほか"
     },
     {
-      "title": "Performant Generative AI with Quantum Priors",
-      "url": "https://arxiv.org/abs/2612.15807",
-      "authors": "Ian Lu, J. Quetzalc\\'oatl Toledo-Mar\\'in ほか"
+      "title": "A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks",
+      "url": "https://arxiv.org/abs/2612.17457",
+      "authors": "Matteo Marchiori, Emiliano Tolotti ほか"
     },
     {
-      "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
-      "url": "https://arxiv.org/abs/2612.15889",
-      "authors": "Denis V. Kurlov, Anatoliy I. Lotkov ほか"
+      "title": "Investigation of Short- and Long-Term Memory Distribution in Optically Driven Non-Markovian Quantum Reservoirs",
+      "url": "https://arxiv.org/abs/2612.17507",
+      "authors": "Abbas Chimeh"
     },
     {
-      "title": "Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control",
-      "url": "https://arxiv.org/abs/2612.15901",
-      "authors": "J. P. Marceaux, Akel Hashim ほか"
+      "title": "Memory Performance of an Open Quantum System for Single-Time and Two-Time Machine Learning Tasks",
+      "url": "https://arxiv.org/abs/2612.17508",
+      "authors": "Abbas Chimeh, Arash Mousavi"
     },
     {
-      "title": "Phantom-Vertex QAOA",
-      "url": "https://arxiv.org/abs/2612.15906",
-      "authors": "Jose Falla, Elijah Pelofske ほか"
+      "title": "Quantum Speed Limits for Weak Values",
+      "url": "https://arxiv.org/abs/2612.17531",
+      "authors": "Andr\\'as Grabarits, Budhaditya Bhattacharjee ほか"
     },
     {
-      "title": "The single-particle coherence witness in networks: exact classical bound and product-branch hierarchy",
-      "url": "https://arxiv.org/abs/2612.15921",
-      "authors": "Yang Xiang"
+      "title": "Symmetry protection and nonreciprocity in qubit dimers with strong spatiotemporal modulation",
+      "url": "https://arxiv.org/abs/2612.17545",
+      "authors": "Zhiyin Tu, Bo-Syun Pan ほか"
     },
     {
-      "title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
-      "url": "https://arxiv.org/abs/2612.15922",
-      "authors": "Abhishek Shringi, Xiantao Li ほか"
+      "title": "Exact Robustness of Transformation Contextuality in Multiqubit Pauli Scenarios",
+      "url": "https://arxiv.org/abs/2612.17546",
+      "authors": "Shabnam Sadat Seyed Ghalichi, Seyed Arash Ghoreishi"
     }
   ]
 }
