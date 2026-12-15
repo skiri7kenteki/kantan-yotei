@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-14",
-  "fetchedAt": "2026-12-14T08:52:48+00:00",
-  "newCount": 71,
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-15T14:54:10+00:00",
+  "newCount": 143,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix",
-      "url": "https://arxiv.org/abs/2612.17359",
-      "authors": "Avinava Dubey, Arijit Sehanobish ほか"
+      "title": "Topological parity protection and Anderson orthogonality catastrophe in the Fermi Polaron",
+      "url": "https://arxiv.org/abs/2612.19089",
+      "authors": "Hugo Catala, Germ\\'an Rodrigo"
     },
     {
-      "title": "BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography",
-      "url": "https://arxiv.org/abs/2612.17362",
-      "authors": "Lu Wei, Yufeng Wang ほか"
+      "title": "What joint measurements buy in testing and estimating invariants of fermionic Gaussian states",
+      "url": "https://arxiv.org/abs/2612.19191",
+      "authors": "Ron Rubin (AlbertSI Technologies, Inc.)"
     },
     {
-      "title": "Pairing Quantum Algorithms with Hardware Platforms for Nonlinear Rotating Machinery",
-      "url": "https://arxiv.org/abs/2612.17406",
-      "authors": "Muhammad Umar, Nasren Azad ほか"
+      "title": "Classical Simulation of Fermionic Quantum Circuits using Excitation Propagation",
+      "url": "https://arxiv.org/abs/2612.19244",
+      "authors": "Erik Schultheis, Thierry N. Kaldenbach"
     },
     {
-      "title": "Quantum Locally Repairable Codes from Bicycle Codes",
-      "url": "https://arxiv.org/abs/2612.17450",
-      "authors": "Ruipan Yang, Qiang Fu ほか"
+      "title": "Spin-based readout of the mechanical motion of a levitated ferromagnet",
+      "url": "https://arxiv.org/abs/2612.19250",
+      "authors": "Robert Smit, Martijn Janse ほか"
     },
     {
-      "title": "A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks",
-      "url": "https://arxiv.org/abs/2612.17457",
-      "authors": "Matteo Marchiori, Emiliano Tolotti ほか"
+      "title": "Finite-size corrections to the quantum approximate optimization algorithm on arbitrary order spin glasses",
+      "url": "https://arxiv.org/abs/2612.19258",
+      "authors": "Abid Khan, Sami Boulebnane ほか"
     },
     {
-      "title": "Investigation of Short- and Long-Term Memory Distribution in Optically Driven Non-Markovian Quantum Reservoirs",
-      "url": "https://arxiv.org/abs/2612.17507",
-      "authors": "Abbas Chimeh"
+      "title": "Quantum algorithm for vibronic simulation of molecular aggregates",
+      "url": "https://arxiv.org/abs/2612.19270",
+      "authors": "Fred Sun, Robert A. Lang ほか"
     },
     {
-      "title": "Memory Performance of an Open Quantum System for Single-Time and Two-Time Machine Learning Tasks",
-      "url": "https://arxiv.org/abs/2612.17508",
-      "authors": "Abbas Chimeh, Arash Mousavi"
+      "title": "All-Optical NV-Center Magnetometry for Power Transformer Diagnostics",
+      "url": "https://arxiv.org/abs/2612.19333",
+      "authors": "Fernando Hildago, O. T. Whaites ほか"
     },
     {
-      "title": "Quantum Speed Limits for Weak Values",
-      "url": "https://arxiv.org/abs/2612.17531",
-      "authors": "Andr\\'as Grabarits, Budhaditya Bhattacharjee ほか"
+      "title": "Detuning-Controlled Thermal Rectification in a Three-Qubit XXZ Spin Chain with Collective Dissipation",
+      "url": "https://arxiv.org/abs/2612.19359",
+      "authors": "S. K. Singh, Jia-Xin Peng ほか"
     },
     {
-      "title": "Symmetry protection and nonreciprocity in qubit dimers with strong spatiotemporal modulation",
-      "url": "https://arxiv.org/abs/2612.17545",
-      "authors": "Zhiyin Tu, Bo-Syun Pan ほか"
+      "title": "Finite-key security of Gaussian-modulated CVQKD without active symmetrisation",
+      "url": "https://arxiv.org/abs/2612.19372",
+      "authors": "Anthony Leverrier"
     },
     {
-      "title": "Exact Robustness of Transformation Contextuality in Multiqubit Pauli Scenarios",
-      "url": "https://arxiv.org/abs/2612.17546",
-      "authors": "Shabnam Sadat Seyed Ghalichi, Seyed Arash Ghoreishi"
+      "title": "Complete characterization of translation-invariant CSS codes by their fusion theories",
+      "url": "https://arxiv.org/abs/2612.19382",
+      "authors": "Evan Wickenden, Noah Welikson ほか"
     }
   ]
 }
