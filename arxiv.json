@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T14:54:10+00:00",
-  "newCount": 143,
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16T09:05:19+00:00",
+  "newCount": 105,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Topological parity protection and Anderson orthogonality catastrophe in the Fermi Polaron",
-      "url": "https://arxiv.org/abs/2612.19089",
-      "authors": "Hugo Catala, Germ\\'an Rodrigo"
+      "title": "Collapsing the cat by crossing the wall",
+      "url": "https://arxiv.org/abs/2612.23035",
+      "authors": "B. Eynard"
     },
     {
-      "title": "What joint measurements buy in testing and estimating invariants of fermionic Gaussian states",
-      "url": "https://arxiv.org/abs/2612.19191",
-      "authors": "Ron Rubin (AlbertSI Technologies, Inc.)"
+      "title": "Lattice Anomalies: Magical and Nonfactorizable",
+      "url": "https://arxiv.org/abs/2612.23130",
+      "authors": "Shunta Takahashi, Zhi Li ほか"
     },
     {
-      "title": "Classical Simulation of Fermionic Quantum Circuits using Excitation Propagation",
-      "url": "https://arxiv.org/abs/2612.19244",
-      "authors": "Erik Schultheis, Thierry N. Kaldenbach"
+      "title": "Exact $\\boldsymbol{\\chi^2}$ Identities for Quantum Decoupling and Convex Splitting",
+      "url": "https://arxiv.org/abs/2612.23159",
+      "authors": "Pavel Shteyner, Rajeev Gangwar ほか"
     },
     {
-      "title": "Spin-based readout of the mechanical motion of a levitated ferromagnet",
-      "url": "https://arxiv.org/abs/2612.19250",
-      "authors": "Robert Smit, Martijn Janse ほか"
+      "title": "Spatially enhanced superposition in a Mexican-Hat potential via the Stern-Gerlach mechanism",
+      "url": "https://arxiv.org/abs/2612.23163",
+      "authors": "Anom Trenggana, Ryan Rizaldy ほか"
     },
     {
-      "title": "Finite-size corrections to the quantum approximate optimization algorithm on arbitrary order spin glasses",
-      "url": "https://arxiv.org/abs/2612.19258",
-      "authors": "Abid Khan, Sami Boulebnane ほか"
+      "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
+      "url": "https://arxiv.org/abs/2612.23165",
+      "authors": "Oleksandr Kyriienko"
     },
     {
-      "title": "Quantum algorithm for vibronic simulation of molecular aggregates",
-      "url": "https://arxiv.org/abs/2612.19270",
-      "authors": "Fred Sun, Robert A. Lang ほか"
+      "title": "Ancilla-Free Log-Depth Circuits for Mutually Unbiased Bases and Classical Shadows",
+      "url": "https://arxiv.org/abs/2612.23172",
+      "authors": "Zhiyao Yang, Huangjun Zhu"
     },
     {
-      "title": "All-Optical NV-Center Magnetometry for Power Transformer Diagnostics",
-      "url": "https://arxiv.org/abs/2612.19333",
-      "authors": "Fernando Hildago, O. T. Whaites ほか"
+      "title": "Correlation without causation: quantum state spaces from Bayesian retrodiction",
+      "url": "https://arxiv.org/abs/2612.23175",
+      "authors": "Jacopo Surace"
     },
     {
-      "title": "Detuning-Controlled Thermal Rectification in a Three-Qubit XXZ Spin Chain with Collective Dissipation",
-      "url": "https://arxiv.org/abs/2612.19359",
-      "authors": "S. K. Singh, Jia-Xin Peng ほか"
+      "title": "Deterministic Preparation of GKP Qudits with Indefinite Causal Order",
+      "url": "https://arxiv.org/abs/2612.23181",
+      "authors": "Seid Koudia, Selssabil Kadid ほか"
     },
     {
-      "title": "Finite-key security of Gaussian-modulated CVQKD without active symmetrisation",
-      "url": "https://arxiv.org/abs/2612.19372",
-      "authors": "Anthony Leverrier"
+      "title": "Forecasting Local Quantum Dynamics with Quantum Simulators",
+      "url": "https://arxiv.org/abs/2612.23226",
+      "authors": "Ruojing Peng, Andrew Zhao ほか"
     },
     {
-      "title": "Complete characterization of translation-invariant CSS codes by their fusion theories",
-      "url": "https://arxiv.org/abs/2612.19382",
-      "authors": "Evan Wickenden, Noah Welikson ほか"
+      "title": "Entanglement formation under local operations and restricted communication in infinite dimension",
+      "url": "https://arxiv.org/abs/2612.23230",
+      "authors": "Kohdai Kuroiwa"
     }
   ]
 }
