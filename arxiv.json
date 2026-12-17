@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-16",
-  "fetchedAt": "2026-12-17T01:16:21+00:00",
-  "newCount": 105,
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-17T23:19:21+00:00",
+  "newCount": 109,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Collapsing the cat by crossing the wall",
-      "url": "https://arxiv.org/abs/2612.23035",
-      "authors": "B. Eynard"
+      "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
+      "url": "https://arxiv.org/abs/2612.25171",
+      "authors": "Soham Pawar, Madhav Patil ほか"
     },
     {
-      "title": "Lattice Anomalies: Magical and Nonfactorizable",
-      "url": "https://arxiv.org/abs/2612.23130",
-      "authors": "Shunta Takahashi, Zhi Li ほか"
+      "title": "Quantum Query Complexity of Weighted Triangle Problems",
+      "url": "https://arxiv.org/abs/2612.25266",
+      "authors": "Naman Goyal"
     },
     {
-      "title": "Exact $\\boldsymbol{\\chi^2}$ Identities for Quantum Decoupling and Convex Splitting",
-      "url": "https://arxiv.org/abs/2612.23159",
-      "authors": "Pavel Shteyner, Rajeev Gangwar ほか"
+      "title": "Quantum Query Complexity of Minimum Weight Cycles",
+      "url": "https://arxiv.org/abs/2612.25279",
+      "authors": "Naman Goyal"
     },
     {
-      "title": "Spatially enhanced superposition in a Mexican-Hat potential via the Stern-Gerlach mechanism",
-      "url": "https://arxiv.org/abs/2612.23163",
-      "authors": "Anom Trenggana, Ryan Rizaldy ほか"
+      "title": "UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme",
+      "url": "https://arxiv.org/abs/2612.25298",
+      "authors": "Ludwig N\\\"utzel, Nina Stockinger ほか"
     },
     {
-      "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
-      "url": "https://arxiv.org/abs/2612.23165",
-      "authors": "Oleksandr Kyriienko"
+      "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
+      "url": "https://arxiv.org/abs/2612.25299",
+      "authors": "Umberto Borla, Na\\\"im E. Mackel ほか"
     },
     {
-      "title": "Ancilla-Free Log-Depth Circuits for Mutually Unbiased Bases and Classical Shadows",
-      "url": "https://arxiv.org/abs/2612.23172",
-      "authors": "Zhiyao Yang, Huangjun Zhu"
+      "title": "Analytical and adaptive variational dynamics of open quantum systems in phase space",
+      "url": "https://arxiv.org/abs/2612.25315",
+      "authors": "Leo Goutte, Vincenzo Savona"
     },
     {
-      "title": "Correlation without causation: quantum state spaces from Bayesian retrodiction",
-      "url": "https://arxiv.org/abs/2612.23175",
-      "authors": "Jacopo Surace"
+      "title": "Shuttling Compilation for Dynamic Quantum Programs on QCCD Architectures",
+      "url": "https://arxiv.org/abs/2612.25317",
+      "authors": "Linus Schulte, Robert Wille"
     },
     {
-      "title": "Deterministic Preparation of GKP Qudits with Indefinite Causal Order",
-      "url": "https://arxiv.org/abs/2612.23181",
-      "authors": "Seid Koudia, Selssabil Kadid ほか"
+      "title": "Learning and mitigating non-Markovian noise in quantum processors",
+      "url": "https://arxiv.org/abs/2612.25327",
+      "authors": "Antoine Brillant, Ewout van den Berg ほか"
     },
     {
-      "title": "Forecasting Local Quantum Dynamics with Quantum Simulators",
-      "url": "https://arxiv.org/abs/2612.23226",
-      "authors": "Ruojing Peng, Andrew Zhao ほか"
+      "title": "Harnessing Thermalization for Quantum-Enhanced Sensing with Many-Body Scars",
+      "url": "https://arxiv.org/abs/2612.25328",
+      "authors": "Xiaoshui Lin, Jiahao Yan ほか"
     },
     {
-      "title": "Entanglement formation under local operations and restricted communication in infinite dimension",
-      "url": "https://arxiv.org/abs/2612.23230",
-      "authors": "Kohdai Kuroiwa"
+      "title": "Coherence processing ability of a channel contributes to its thermodynamic utility",
+      "url": "https://arxiv.org/abs/2612.25335",
+      "authors": "Dhanuja G. S., Himanshu Badhani"
     }
   ]
 }
