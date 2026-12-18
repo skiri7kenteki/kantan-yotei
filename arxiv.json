@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-17",
-  "fetchedAt": "2026-12-17T23:19:21+00:00",
-  "newCount": 109,
+  "date": "2026-12-18",
+  "fetchedAt": "2026-12-18T23:19:10+00:00",
+  "newCount": 108,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
-      "url": "https://arxiv.org/abs/2612.25171",
-      "authors": "Soham Pawar, Madhav Patil ほか"
+      "title": "On the Low-Noise Quantum Capacity of the Depolarizing Channel",
+      "url": "https://arxiv.org/abs/2612.27233",
+      "authors": "Hassan Khodaiemehr, Chen Feng"
     },
     {
-      "title": "Quantum Query Complexity of Weighted Triangle Problems",
-      "url": "https://arxiv.org/abs/2612.25266",
-      "authors": "Naman Goyal"
+      "title": "EquaCert: Verifying Completeness Results for Quantum Circuits in Agda",
+      "url": "https://arxiv.org/abs/2612.27300",
+      "authors": "Xiaoning Bian, Sarah Meng Li ほか"
     },
     {
-      "title": "Quantum Query Complexity of Minimum Weight Cycles",
-      "url": "https://arxiv.org/abs/2612.25279",
-      "authors": "Naman Goyal"
+      "title": "Too Many Perspectives, Not World Enough: A Metaphysical Appraisal of Relational Quantum Mechanics",
+      "url": "https://arxiv.org/abs/2612.27305",
+      "authors": "Andrea Oldofredi, Antonio Vassallo"
     },
     {
-      "title": "UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme",
-      "url": "https://arxiv.org/abs/2612.25298",
-      "authors": "Ludwig N\\\"utzel, Nina Stockinger ほか"
+      "title": "Phase dependent optical response of hybrid cavity magnonical system",
+      "url": "https://arxiv.org/abs/2612.27312",
+      "authors": "K. Farooq, Rob den Teuling ほか"
     },
     {
-      "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
-      "url": "https://arxiv.org/abs/2612.25299",
-      "authors": "Umberto Borla, Na\\\"im E. Mackel ほか"
+      "title": "Scott-Type Bounds for Approximate k-Uniform States",
+      "url": "https://arxiv.org/abs/2612.27314",
+      "authors": "Yu Ning"
     },
     {
-      "title": "Analytical and adaptive variational dynamics of open quantum systems in phase space",
-      "url": "https://arxiv.org/abs/2612.25315",
-      "authors": "Leo Goutte, Vincenzo Savona"
+      "title": "Factoring on noisy quantum computers without mid-circuit fresh qubits",
+      "url": "https://arxiv.org/abs/2612.27326",
+      "authors": "Anurag Anshu, Sitan Chen ほか"
     },
     {
-      "title": "Shuttling Compilation for Dynamic Quantum Programs on QCCD Architectures",
-      "url": "https://arxiv.org/abs/2612.25317",
-      "authors": "Linus Schulte, Robert Wille"
+      "title": "A unified algebraic framework for quantum reference frames",
+      "url": "https://arxiv.org/abs/2612.27338",
+      "authors": "Alberto Spalvieri, Giacomo Boschi ほか"
     },
     {
-      "title": "Learning and mitigating non-Markovian noise in quantum processors",
-      "url": "https://arxiv.org/abs/2612.25327",
-      "authors": "Antoine Brillant, Ewout van den Berg ほか"
+      "title": "An Optical Clock Without White Frequency Noise",
+      "url": "https://arxiv.org/abs/2612.27351",
+      "authors": "Felix Russo, Florian Meier ほか"
     },
     {
-      "title": "Harnessing Thermalization for Quantum-Enhanced Sensing with Many-Body Scars",
-      "url": "https://arxiv.org/abs/2612.25328",
-      "authors": "Xiaoshui Lin, Jiahao Yan ほか"
+      "title": "Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation",
+      "url": "https://arxiv.org/abs/2612.27361",
+      "authors": "Emil K. F. Donkersloot, Ren\\'{e} Sondenheimer"
     },
     {
-      "title": "Coherence processing ability of a channel contributes to its thermodynamic utility",
-      "url": "https://arxiv.org/abs/2612.25335",
-      "authors": "Dhanuja G. S., Himanshu Badhani"
+      "title": "Optimal multifunction estimation in quantum sensor networks",
+      "url": "https://arxiv.org/abs/2612.27374",
+      "authors": "Lorc{\\'a}n O Conlon, Erfan Abbasgholinejad ほか"
     }
   ]
 }
