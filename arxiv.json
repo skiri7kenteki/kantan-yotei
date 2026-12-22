@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-18",
-  "fetchedAt": "2026-12-18T23:19:10+00:00",
-  "newCount": 108,
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-22T01:56:55+00:00",
+  "newCount": 88,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "On the Low-Noise Quantum Capacity of the Depolarizing Channel",
-      "url": "https://arxiv.org/abs/2612.27233",
-      "authors": "Hassan Khodaiemehr, Chen Feng"
+      "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+      "url": "https://arxiv.org/abs/2612.29498",
+      "authors": "Maciej Wi\\'sniewski, Artur Czerwinski"
     },
     {
-      "title": "EquaCert: Verifying Completeness Results for Quantum Circuits in Agda",
-      "url": "https://arxiv.org/abs/2612.27300",
-      "authors": "Xiaoning Bian, Sarah Meng Li ほか"
+      "title": "Mixed-state quantum topological order without topological entanglement",
+      "url": "https://arxiv.org/abs/2612.29500",
+      "authors": "Mircea Bejan, Curt von Keyserlingk"
     },
     {
-      "title": "Too Many Perspectives, Not World Enough: A Metaphysical Appraisal of Relational Quantum Mechanics",
-      "url": "https://arxiv.org/abs/2612.27305",
-      "authors": "Andrea Oldofredi, Antonio Vassallo"
+      "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
+      "url": "https://arxiv.org/abs/2612.29507",
+      "authors": "Edoardo Alessandroni, Annarita Scocco ほか"
     },
     {
-      "title": "Phase dependent optical response of hybrid cavity magnonical system",
-      "url": "https://arxiv.org/abs/2612.27312",
-      "authors": "K. Farooq, Rob den Teuling ほか"
+      "title": "A comprehensive quantum information module for Qibo",
+      "url": "https://arxiv.org/abs/2612.29517",
+      "authors": "Renato M. S. Farias, Andrea Papaluca ほか"
     },
     {
-      "title": "Scott-Type Bounds for Approximate k-Uniform States",
-      "url": "https://arxiv.org/abs/2612.27314",
-      "authors": "Yu Ning"
+      "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
+      "url": "https://arxiv.org/abs/2612.29525",
+      "authors": "Ha Cong Nguyen, Maxime M\\'edevielle ほか"
     },
     {
-      "title": "Factoring on noisy quantum computers without mid-circuit fresh qubits",
-      "url": "https://arxiv.org/abs/2612.27326",
-      "authors": "Anurag Anshu, Sitan Chen ほか"
+      "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
+      "url": "https://arxiv.org/abs/2612.29527",
+      "authors": "David Aguirre, Mikel Sanz"
     },
     {
-      "title": "A unified algebraic framework for quantum reference frames",
-      "url": "https://arxiv.org/abs/2612.27338",
-      "authors": "Alberto Spalvieri, Giacomo Boschi ほか"
+      "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
+      "url": "https://arxiv.org/abs/2612.29531",
+      "authors": "Ilia A. Luchnikov, Stefano Carrazza ほか"
     },
     {
-      "title": "An Optical Clock Without White Frequency Noise",
-      "url": "https://arxiv.org/abs/2612.27351",
-      "authors": "Felix Russo, Florian Meier ほか"
+      "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
+      "url": "https://arxiv.org/abs/2612.29543",
+      "authors": "Francesco Paganelli, Michele Grossi ほか"
     },
     {
-      "title": "Spatial EPR steering in spontaneous parametric down-conversion beyond the double-Gaussian approximation",
-      "url": "https://arxiv.org/abs/2612.27361",
-      "authors": "Emil K. F. Donkersloot, Ren\\'{e} Sondenheimer"
+      "title": "Non-ideal quantum reference frames can provide more information than ideal ones",
+      "url": "https://arxiv.org/abs/2612.29554",
+      "authors": "Apostolos Giovanakis, S\\'ebastien Christophe Garmier ほか"
     },
     {
-      "title": "Optimal multifunction estimation in quantum sensor networks",
-      "url": "https://arxiv.org/abs/2612.27374",
-      "authors": "Lorc{\\'a}n O Conlon, Erfan Abbasgholinejad ほか"
+      "title": "Unitary evolution, determinism and reversibility, and entropy conservation",
+      "url": "https://arxiv.org/abs/2612.29586",
+      "authors": "Gabriele Carcassi, Tobias Thrien ほか"
     }
   ]
 }
