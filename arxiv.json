@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-22",
-  "fetchedAt": "2026-12-23T00:08:23+00:00",
-  "newCount": 171,
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T23:55:56+00:00",
+  "newCount": 118,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
-      "url": "https://arxiv.org/abs/2612.31381",
-      "authors": "Pradip Bhattarai, Sangchul Oh"
+      "title": "When more trials require more information per trial",
+      "url": "https://arxiv.org/abs/2612.35536",
+      "authors": "Lei You"
     },
     {
-      "title": "A Simple Dilemma for QBism",
-      "url": "https://arxiv.org/abs/2612.31385",
-      "authors": "Emily Adlam"
+      "title": "Few-photon scattering with time-modulated emitters in structured waveguides",
+      "url": "https://arxiv.org/abs/2612.35606",
+      "authors": "Joan Agust\\'i, Tom\\'as Levy-Yeyati ほか"
     },
     {
-      "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
-      "url": "https://arxiv.org/abs/2612.31398",
-      "authors": "Krishnan Suresh"
+      "title": "Time-optimal unital dynamics for a single qubit",
+      "url": "https://arxiv.org/abs/2612.35614",
+      "authors": "Alfonso Fern\\'andez de Bobadilla"
     },
     {
-      "title": "Amortized Quantum Layer Training for Language Models",
-      "url": "https://arxiv.org/abs/2612.31419",
-      "authors": "Keun Jun Park, Hangyeol Park"
+      "title": "Error correction from sequentially emitted random matrix product codes",
+      "url": "https://arxiv.org/abs/2612.35617",
+      "authors": "Luca Lumia, Arman Sauliere ほか"
     },
     {
-      "title": "Calibrating differential quantum sensors: Statistical parameter estimation, theory of accuracy, calibration techniques and precision limits",
-      "url": "https://arxiv.org/abs/2612.31453",
-      "authors": "David B. Reinhardt, Matthias Kracklauer ほか"
+      "title": "Absence of exponential dephasing in two-dimensional diffusive quantum systems",
+      "url": "https://arxiv.org/abs/2612.35630",
+      "authors": "J. Alexander Jacoby, Curt von Keyserlingk ほか"
     },
     {
-      "title": "Universal Effects of Tidal Curvature on Radiative Decay of Multilevel Emitters",
-      "url": "https://arxiv.org/abs/2612.31461",
-      "authors": "Navdeep Arya, Kacper D\\k{e}bski ほか"
+      "title": "The Algebraic Geometry of Frustration-Free Ferromagnets: From Ground State Manifolds to Unitary Designs",
+      "url": "https://arxiv.org/abs/2612.35639",
+      "authors": "Marco Lastres, Sanjay Moudgalya"
     },
     {
-      "title": "On Lindblad dynamics under normalized generators",
-      "url": "https://arxiv.org/abs/2612.31474",
-      "authors": "Alfonso Fern\\'{a}ndez de Bobadilla, Guillem M\\\"{u}ller-Rigat ほか"
+      "title": "Multi-seed Krylov complexity and Ruelle-Pollicott resonances of Floquet evolution",
+      "url": "https://arxiv.org/abs/2612.35643",
+      "authors": "Dmitrii A. Trunin"
     },
     {
-      "title": "Finite-size performance of decoded quantum interferometry",
-      "url": "https://arxiv.org/abs/2612.31481",
-      "authors": "Amir Sasanfar, Daniel Heineken ほか"
+      "title": "Sequence Dependence in the Partial Distillation of Graph States",
+      "url": "https://arxiv.org/abs/2612.35645",
+      "authors": "Mingyuan Wang"
     },
     {
-      "title": "Quantum algorithm for computing radiative opacities of hot dense plasmas",
-      "url": "https://arxiv.org/abs/2612.31491",
-      "authors": "Mason L. Rhodes, Torin F. Stetina"
+      "title": "Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise",
+      "url": "https://arxiv.org/abs/2612.35649",
+      "authors": "Janik Kramer, Rene B\\\"ottcher ほか"
     },
     {
-      "title": "Reconfigurable four-photon entanglement from a telecom C-band quantum dot",
-      "url": "https://arxiv.org/abs/2612.31499",
-      "authors": "Nico Hauser, Sebastian Mayer ほか"
+      "title": "Hierarchical post-selection of resource states for the RHG lattice",
+      "url": "https://arxiv.org/abs/2612.35651",
+      "authors": "David Dentelski"
     }
   ]
 }
