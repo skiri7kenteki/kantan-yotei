@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-21",
-  "fetchedAt": "2026-12-22T01:56:55+00:00",
-  "newCount": 88,
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-23T00:08:23+00:00",
+  "newCount": 171,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
-      "url": "https://arxiv.org/abs/2612.29498",
-      "authors": "Maciej Wi\\'sniewski, Artur Czerwinski"
+      "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
+      "url": "https://arxiv.org/abs/2612.31381",
+      "authors": "Pradip Bhattarai, Sangchul Oh"
     },
     {
-      "title": "Mixed-state quantum topological order without topological entanglement",
-      "url": "https://arxiv.org/abs/2612.29500",
-      "authors": "Mircea Bejan, Curt von Keyserlingk"
+      "title": "A Simple Dilemma for QBism",
+      "url": "https://arxiv.org/abs/2612.31385",
+      "authors": "Emily Adlam"
     },
     {
-      "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
-      "url": "https://arxiv.org/abs/2612.29507",
-      "authors": "Edoardo Alessandroni, Annarita Scocco ほか"
+      "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
+      "url": "https://arxiv.org/abs/2612.31398",
+      "authors": "Krishnan Suresh"
     },
     {
-      "title": "A comprehensive quantum information module for Qibo",
-      "url": "https://arxiv.org/abs/2612.29517",
-      "authors": "Renato M. S. Farias, Andrea Papaluca ほか"
+      "title": "Amortized Quantum Layer Training for Language Models",
+      "url": "https://arxiv.org/abs/2612.31419",
+      "authors": "Keun Jun Park, Hangyeol Park"
     },
     {
-      "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
-      "url": "https://arxiv.org/abs/2612.29525",
-      "authors": "Ha Cong Nguyen, Maxime M\\'edevielle ほか"
+      "title": "Calibrating differential quantum sensors: Statistical parameter estimation, theory of accuracy, calibration techniques and precision limits",
+      "url": "https://arxiv.org/abs/2612.31453",
+      "authors": "David B. Reinhardt, Matthias Kracklauer ほか"
     },
     {
-      "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
-      "url": "https://arxiv.org/abs/2612.29527",
-      "authors": "David Aguirre, Mikel Sanz"
+      "title": "Universal Effects of Tidal Curvature on Radiative Decay of Multilevel Emitters",
+      "url": "https://arxiv.org/abs/2612.31461",
+      "authors": "Navdeep Arya, Kacper D\\k{e}bski ほか"
     },
     {
-      "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
-      "url": "https://arxiv.org/abs/2612.29531",
-      "authors": "Ilia A. Luchnikov, Stefano Carrazza ほか"
+      "title": "On Lindblad dynamics under normalized generators",
+      "url": "https://arxiv.org/abs/2612.31474",
+      "authors": "Alfonso Fern\\'{a}ndez de Bobadilla, Guillem M\\\"{u}ller-Rigat ほか"
     },
     {
-      "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
-      "url": "https://arxiv.org/abs/2612.29543",
-      "authors": "Francesco Paganelli, Michele Grossi ほか"
+      "title": "Finite-size performance of decoded quantum interferometry",
+      "url": "https://arxiv.org/abs/2612.31481",
+      "authors": "Amir Sasanfar, Daniel Heineken ほか"
     },
     {
-      "title": "Non-ideal quantum reference frames can provide more information than ideal ones",
-      "url": "https://arxiv.org/abs/2612.29554",
-      "authors": "Apostolos Giovanakis, S\\'ebastien Christophe Garmier ほか"
+      "title": "Quantum algorithm for computing radiative opacities of hot dense plasmas",
+      "url": "https://arxiv.org/abs/2612.31491",
+      "authors": "Mason L. Rhodes, Torin F. Stetina"
     },
     {
-      "title": "Unitary evolution, determinism and reversibility, and entropy conservation",
-      "url": "https://arxiv.org/abs/2612.29586",
-      "authors": "Gabriele Carcassi, Tobias Thrien ほか"
+      "title": "Reconfigurable four-photon entanglement from a telecom C-band quantum dot",
+      "url": "https://arxiv.org/abs/2612.31499",
+      "authors": "Nico Hauser, Sebastian Mayer ほか"
     }
   ]
 }
