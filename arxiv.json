@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-23",
-  "fetchedAt": "2026-12-23T23:55:56+00:00",
-  "newCount": 118,
+  "date": "2026-12-24",
+  "fetchedAt": "2026-12-24T23:52:45+00:00",
+  "newCount": 100,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "When more trials require more information per trial",
-      "url": "https://arxiv.org/abs/2612.35536",
-      "authors": "Lei You"
+      "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+      "url": "https://arxiv.org/abs/2612.37764",
+      "authors": "Jose Luis Rosales"
     },
     {
-      "title": "Few-photon scattering with time-modulated emitters in structured waveguides",
-      "url": "https://arxiv.org/abs/2612.35606",
-      "authors": "Joan Agust\\'i, Tom\\'as Levy-Yeyati ほか"
+      "title": "Mermin-Wagner constraints on local decoherence",
+      "url": "https://arxiv.org/abs/2612.37790",
+      "authors": "Ruochen Ma, Abhijat Sarma ほか"
     },
     {
-      "title": "Time-optimal unital dynamics for a single qubit",
-      "url": "https://arxiv.org/abs/2612.35614",
-      "authors": "Alfonso Fern\\'andez de Bobadilla"
+      "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
+      "url": "https://arxiv.org/abs/2612.37793",
+      "authors": "Emil Otis Rosanowski, Jurek Eisinger ほか"
     },
     {
-      "title": "Error correction from sequentially emitted random matrix product codes",
-      "url": "https://arxiv.org/abs/2612.35617",
-      "authors": "Luca Lumia, Arman Sauliere ほか"
+      "title": "Irrealism as the failure of strict classicality",
+      "url": "https://arxiv.org/abs/2612.37795",
+      "authors": "David Schmid, Roberto D. Baldij\\~{a}o ほか"
     },
     {
-      "title": "Absence of exponential dephasing in two-dimensional diffusive quantum systems",
-      "url": "https://arxiv.org/abs/2612.35630",
-      "authors": "J. Alexander Jacoby, Curt von Keyserlingk ほか"
+      "title": "Tensor-Network Balanced Truncation for Open Quantum Dynamics",
+      "url": "https://arxiv.org/abs/2612.37806",
+      "authors": "Huanhai Zhou, Bo-Rui Jin ほか"
     },
     {
-      "title": "The Algebraic Geometry of Frustration-Free Ferromagnets: From Ground State Manifolds to Unitary Designs",
-      "url": "https://arxiv.org/abs/2612.35639",
-      "authors": "Marco Lastres, Sanjay Moudgalya"
+      "title": "Squared errors in joint measurements of three sharp binary observables with exactly two anticommuting pairs",
+      "url": "https://arxiv.org/abs/2612.37810",
+      "authors": "Jin Cai, Sixia Yu"
     },
     {
-      "title": "Multi-seed Krylov complexity and Ruelle-Pollicott resonances of Floquet evolution",
-      "url": "https://arxiv.org/abs/2612.35643",
-      "authors": "Dmitrii A. Trunin"
+      "title": "Generating global randomness and hiding nonlocal magic with quantum dynamics on local subsystems",
+      "url": "https://arxiv.org/abs/2612.37813",
+      "authors": "Tamara Kohler, Shengqiao Luo ほか"
     },
     {
-      "title": "Sequence Dependence in the Partial Distillation of Graph States",
-      "url": "https://arxiv.org/abs/2612.35645",
-      "authors": "Mingyuan Wang"
+      "title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
+      "url": "https://arxiv.org/abs/2612.37819",
+      "authors": "Francesco Nappi, Mirko Arienzo ほか"
     },
     {
-      "title": "Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise",
-      "url": "https://arxiv.org/abs/2612.35649",
-      "authors": "Janik Kramer, Rene B\\\"ottcher ほか"
+      "title": "Stabilization of a Dissipative Cat Qubit from Ultrastrong Light-Matter Coupling",
+      "url": "https://arxiv.org/abs/2612.37820",
+      "authors": "Alberto Mercurio, Filippo Ferrari ほか"
     },
     {
-      "title": "Hierarchical post-selection of resource states for the RHG lattice",
-      "url": "https://arxiv.org/abs/2612.35651",
-      "authors": "David Dentelski"
+      "title": "Pricing the arrow of time in thermal processes",
+      "url": "https://arxiv.org/abs/2612.37826",
+      "authors": "Gaetano Sammartino, Kyrylo Simonov ほか"
     }
   ]
 }
