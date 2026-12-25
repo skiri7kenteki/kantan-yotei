@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-24",
-  "fetchedAt": "2026-12-24T23:52:45+00:00",
-  "newCount": 100,
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25T23:40:18+00:00",
+  "newCount": 87,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
-      "url": "https://arxiv.org/abs/2612.37764",
-      "authors": "Jose Luis Rosales"
+      "title": "Annihilation and Creation Operators on the Two-Sphere via Coherent-State Quantization",
+      "url": "https://arxiv.org/abs/2612.39771",
+      "authors": "A. Rabeie"
     },
     {
-      "title": "Mermin-Wagner constraints on local decoherence",
-      "url": "https://arxiv.org/abs/2612.37790",
-      "authors": "Ruochen Ma, Abhijat Sarma ほか"
+      "title": "Quantum speed limits based on Bures fidelity for arbitrary mixed initial states",
+      "url": "https://arxiv.org/abs/2612.39783",
+      "authors": "Nicol\\'as M. Isa, Ana P. Majtey ほか"
     },
     {
-      "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
-      "url": "https://arxiv.org/abs/2612.37793",
-      "authors": "Emil Otis Rosanowski, Jurek Eisinger ほか"
+      "title": "The Interaction Geometry of Many-Body Quantum Magic",
+      "url": "https://arxiv.org/abs/2612.39792",
+      "authors": "Karun Gadge, Rishabh Jha"
     },
     {
-      "title": "Irrealism as the failure of strict classicality",
-      "url": "https://arxiv.org/abs/2612.37795",
-      "authors": "David Schmid, Roberto D. Baldij\\~{a}o ほか"
+      "title": "Super-resolution estimation of energy differences within and between Hamiltonians",
+      "url": "https://arxiv.org/abs/2612.39794",
+      "authors": "D\\'aire Scully, Emily Haworth ほか"
     },
     {
-      "title": "Tensor-Network Balanced Truncation for Open Quantum Dynamics",
-      "url": "https://arxiv.org/abs/2612.37806",
-      "authors": "Huanhai Zhou, Bo-Rui Jin ほか"
+      "title": "Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry",
+      "url": "https://arxiv.org/abs/2612.39799",
+      "authors": "Yudai Suzuki, Ren\\'e Zander ほか"
     },
     {
-      "title": "Squared errors in joint measurements of three sharp binary observables with exactly two anticommuting pairs",
-      "url": "https://arxiv.org/abs/2612.37810",
-      "authors": "Jin Cai, Sixia Yu"
+      "title": "Entanglement on a plate, served by classical gravity",
+      "url": "https://arxiv.org/abs/2612.39828",
+      "authors": "Isaac Layton, Emanuele Panella"
     },
     {
-      "title": "Generating global randomness and hiding nonlocal magic with quantum dynamics on local subsystems",
-      "url": "https://arxiv.org/abs/2612.37813",
-      "authors": "Tamara Kohler, Shengqiao Luo ほか"
+      "title": "Positive Quantum Geometry in Bosonic Bogoliubov Systems",
+      "url": "https://arxiv.org/abs/2612.39829",
+      "authors": "Erlend Sylju{\\aa}sen"
     },
     {
-      "title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
-      "url": "https://arxiv.org/abs/2612.37819",
-      "authors": "Francesco Nappi, Mirko Arienzo ほか"
+      "title": "Replica probes of the chiral central charge in free fermion systems",
+      "url": "https://arxiv.org/abs/2612.39863",
+      "authors": "Julian Gass, Michael Levin"
     },
     {
-      "title": "Stabilization of a Dissipative Cat Qubit from Ultrastrong Light-Matter Coupling",
-      "url": "https://arxiv.org/abs/2612.37820",
-      "authors": "Alberto Mercurio, Filippo Ferrari ほか"
+      "title": "Wideband Kinetic Inductance Squeezer",
+      "url": "https://arxiv.org/abs/2612.39872",
+      "authors": "Logan Howe, Corwin Shiu ほか"
     },
     {
-      "title": "Pricing the arrow of time in thermal processes",
-      "url": "https://arxiv.org/abs/2612.37826",
-      "authors": "Gaetano Sammartino, Kyrylo Simonov ほか"
+      "title": "High-Efficiency Beam Arrays with Simultaneous Phase and Amplitude Control for Qubit Manipulation",
+      "url": "https://arxiv.org/abs/2612.39902",
+      "authors": "Midhuna Duraisamy Suganthi, George Tomaras ほか"
     }
   ]
 }
