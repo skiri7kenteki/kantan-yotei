@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T23:40:18+00:00",
-  "newCount": 87,
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-30T01:09:42+00:00",
+  "newCount": 152,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Annihilation and Creation Operators on the Two-Sphere via Coherent-State Quantization",
-      "url": "https://arxiv.org/abs/2612.39771",
-      "authors": "A. Rabeie"
+      "title": "Exceptional-Point-Controlled Mpemba-Like Energy Relaxation in an Open Quantum Battery",
+      "url": "https://arxiv.org/abs/2612.41459",
+      "authors": "Ni-Ya Zhuang, Shun-Cai Zhao"
     },
     {
-      "title": "Quantum speed limits based on Bures fidelity for arbitrary mixed initial states",
-      "url": "https://arxiv.org/abs/2612.39783",
-      "authors": "Nicol\\'as M. Isa, Ana P. Majtey ほか"
+      "title": "Quantum Perfect Matchings: From Planar Structure to Undecidability",
+      "url": "https://arxiv.org/abs/2612.41465",
+      "authors": "Ailian Chen"
     },
     {
-      "title": "The Interaction Geometry of Many-Body Quantum Magic",
-      "url": "https://arxiv.org/abs/2612.39792",
-      "authors": "Karun Gadge, Rishabh Jha"
+      "title": "Climbing the Clifford Hierarchy II",
+      "url": "https://arxiv.org/abs/2612.41496",
+      "authors": "Akash Bhople, Tefjol Pllaha ほか"
     },
     {
-      "title": "Super-resolution estimation of energy differences within and between Hamiltonians",
-      "url": "https://arxiv.org/abs/2612.39794",
-      "authors": "D\\'aire Scully, Emily Haworth ほか"
+      "title": "Quantum Geometry of a Cloak",
+      "url": "https://arxiv.org/abs/2612.41503",
+      "authors": "Mohamed Hatifi"
     },
     {
-      "title": "Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry",
-      "url": "https://arxiv.org/abs/2612.39799",
-      "authors": "Yudai Suzuki, Ren\\'e Zander ほか"
+      "title": "Distributed Quantum-Centric Supercomputing for Electronic Structure",
+      "url": "https://arxiv.org/abs/2612.41531",
+      "authors": "Grier M. Jones, Aditya K. Rao ほか"
     },
     {
-      "title": "Entanglement on a plate, served by classical gravity",
-      "url": "https://arxiv.org/abs/2612.39828",
-      "authors": "Isaac Layton, Emanuele Panella"
+      "title": "Microlocal Derivation of Low-Energy Effective Models for Tight-Binding Operators on Locally Deformed Lattices",
+      "url": "https://arxiv.org/abs/2612.41552",
+      "authors": "Fran\\c{c}ois Fillion-Gourdeau, Emmanuel Lorin ほか"
     },
     {
-      "title": "Positive Quantum Geometry in Bosonic Bogoliubov Systems",
-      "url": "https://arxiv.org/abs/2612.39829",
-      "authors": "Erlend Sylju{\\aa}sen"
+      "title": "Wideband Error-Feedback Quantization Noise Shaping for Pilot-Assisted Continuous-Variable Quantum Key Distribution with Low-Resolution Digital-to-Analog Converters",
+      "url": "https://arxiv.org/abs/2612.41695",
+      "authors": "Lu Fan, Yunsong Yin ほか"
     },
     {
-      "title": "Replica probes of the chiral central charge in free fermion systems",
-      "url": "https://arxiv.org/abs/2612.39863",
-      "authors": "Julian Gass, Michael Levin"
+      "title": "Drift and cross-device transfer of a quantum feature map on two 156-qubit processors",
+      "url": "https://arxiv.org/abs/2612.41727",
+      "authors": "Tomoya Hayata"
     },
     {
-      "title": "Wideband Kinetic Inductance Squeezer",
-      "url": "https://arxiv.org/abs/2612.39872",
-      "authors": "Logan Howe, Corwin Shiu ほか"
+      "title": "Bogoliubov-Mode Spectroscopy and Indirect Motional Thermometry via Floquet-Induced Sideband Transitions in a Trapped Ion",
+      "url": "https://arxiv.org/abs/2612.41758",
+      "authors": "Tetsu Kinase, Ippei Nakamura ほか"
     },
     {
-      "title": "High-Efficiency Beam Arrays with Simultaneous Phase and Amplitude Control for Qubit Manipulation",
-      "url": "https://arxiv.org/abs/2612.39902",
-      "authors": "Midhuna Duraisamy Suganthi, George Tomaras ほか"
+      "title": "Destruction of Dynamic Localization by Local Monitoring",
+      "url": "https://arxiv.org/abs/2612.41761",
+      "authors": "Ashlin V. Thomas, Masudul Haque ほか"
     }
   ]
 }
