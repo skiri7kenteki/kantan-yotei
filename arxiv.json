@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-29",
-  "fetchedAt": "2026-12-30T01:09:42+00:00",
-  "newCount": 152,
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-31T00:52:04+00:00",
+  "newCount": 81,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Exceptional-Point-Controlled Mpemba-Like Energy Relaxation in an Open Quantum Battery",
-      "url": "https://arxiv.org/abs/2612.41459",
-      "authors": "Ni-Ya Zhuang, Shun-Cai Zhao"
+      "title": "Detecting bound and unbound entanglement in GKP states",
+      "url": "https://arxiv.org/abs/2612.45406",
+      "authors": "E. Shchukin, P. van Loock"
     },
     {
-      "title": "Quantum Perfect Matchings: From Planar Structure to Undecidability",
-      "url": "https://arxiv.org/abs/2612.41465",
-      "authors": "Ailian Chen"
+      "title": "Quantum entropies in spacetime",
+      "url": "https://arxiv.org/abs/2612.45413",
+      "authors": "Carla Ferradini, Ramona Wolf ほか"
     },
     {
-      "title": "Climbing the Clifford Hierarchy II",
-      "url": "https://arxiv.org/abs/2612.41496",
-      "authors": "Akash Bhople, Tefjol Pllaha ほか"
+      "title": "Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit",
+      "url": "https://arxiv.org/abs/2612.45418",
+      "authors": "Ming-Rui Li, Shi-Xin Zhang ほか"
     },
     {
-      "title": "Quantum Geometry of a Cloak",
-      "url": "https://arxiv.org/abs/2612.41503",
-      "authors": "Mohamed Hatifi"
+      "title": "Fermionic mixed-state entanglement from correlations alone",
+      "url": "https://arxiv.org/abs/2612.45422",
+      "authors": "Ali G. Moghaddam, Saeed H. Abedinpour ほか"
     },
     {
-      "title": "Distributed Quantum-Centric Supercomputing for Electronic Structure",
-      "url": "https://arxiv.org/abs/2612.41531",
-      "authors": "Grier M. Jones, Aditya K. Rao ほか"
+      "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes",
+      "url": "https://arxiv.org/abs/2612.45424",
+      "authors": "Hsuan-Chu Chen, Laura S. Herzog ほか"
     },
     {
-      "title": "Microlocal Derivation of Low-Energy Effective Models for Tight-Binding Operators on Locally Deformed Lattices",
-      "url": "https://arxiv.org/abs/2612.41552",
-      "authors": "Fran\\c{c}ois Fillion-Gourdeau, Emmanuel Lorin ほか"
+      "title": "QEDO: software for certified audits of decoder optimality",
+      "url": "https://arxiv.org/abs/2612.45429",
+      "authors": "David Dentelski"
     },
     {
-      "title": "Wideband Error-Feedback Quantization Noise Shaping for Pilot-Assisted Continuous-Variable Quantum Key Distribution with Low-Resolution Digital-to-Analog Converters",
-      "url": "https://arxiv.org/abs/2612.41695",
-      "authors": "Lu Fan, Yunsong Yin ほか"
+      "title": "Symmetry constraints on non-Markovian master equations",
+      "url": "https://arxiv.org/abs/2612.45436",
+      "authors": "Alessandra Colla, Andrea Smirne"
     },
     {
-      "title": "Drift and cross-device transfer of a quantum feature map on two 156-qubit processors",
-      "url": "https://arxiv.org/abs/2612.41727",
-      "authors": "Tomoya Hayata"
+      "title": "Self-referenced phase correction for coherent beam combining with tapped light",
+      "url": "https://arxiv.org/abs/2612.45458",
+      "authors": "Mojdeh S. Najafabadi, Nikolay Kalinin ほか"
     },
     {
-      "title": "Bogoliubov-Mode Spectroscopy and Indirect Motional Thermometry via Floquet-Induced Sideband Transitions in a Trapped Ion",
-      "url": "https://arxiv.org/abs/2612.41758",
-      "authors": "Tetsu Kinase, Ippei Nakamura ほか"
+      "title": "Adapting Quantum Codes to New Errors",
+      "url": "https://arxiv.org/abs/2612.45463",
+      "authors": "Ning Bao, Christian Ferko ほか"
     },
     {
-      "title": "Destruction of Dynamic Localization by Local Monitoring",
-      "url": "https://arxiv.org/abs/2612.41761",
-      "authors": "Ashlin V. Thomas, Masudul Haque ほか"
+      "title": "Device-independent quantum key distribution secure against memory effects",
+      "url": "https://arxiv.org/abs/2612.45487",
+      "authors": "Martin Sandfuchs, Renato Renner"
     }
   ]
 }
