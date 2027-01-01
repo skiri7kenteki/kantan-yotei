@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-30",
-  "fetchedAt": "2026-12-31T00:52:04+00:00",
-  "newCount": 81,
+  "date": "2026-12-31",
+  "fetchedAt": "2027-01-01T01:09:52+00:00",
+  "newCount": 93,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "Detecting bound and unbound entanglement in GKP states",
-      "url": "https://arxiv.org/abs/2612.45406",
-      "authors": "E. Shchukin, P. van Loock"
+      "title": "The Spin-Geometry Theorem and a possibility for subquantum physics",
+      "url": "https://arxiv.org/abs/2612.47228",
+      "authors": "Nathan Cohen, Luis C. Barbado ほか"
     },
     {
-      "title": "Quantum entropies in spacetime",
-      "url": "https://arxiv.org/abs/2612.45413",
-      "authors": "Carla Ferradini, Ramona Wolf ほか"
+      "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
+      "url": "https://arxiv.org/abs/2612.47232",
+      "authors": "Martin J. Uttendorfer, Marc Landmann ほか"
     },
     {
-      "title": "Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit",
-      "url": "https://arxiv.org/abs/2612.45418",
-      "authors": "Ming-Rui Li, Shi-Xin Zhang ほか"
+      "title": "Entanglement crossover at the merging of imaginary Dirac points",
+      "url": "https://arxiv.org/abs/2612.47236",
+      "authors": "Francisco Salvado-Dias, Federico Roccati"
     },
     {
-      "title": "Fermionic mixed-state entanglement from correlations alone",
-      "url": "https://arxiv.org/abs/2612.45422",
-      "authors": "Ali G. Moghaddam, Saeed H. Abedinpour ほか"
+      "title": "Decoherence-free interactions between giant atoms in a cavity array beyond the Markov approximation",
+      "url": "https://arxiv.org/abs/2612.47289",
+      "authors": "Anah\\'i Olmedo-Rodr\\'iguez, Rosa Reyes ほか"
     },
     {
-      "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes",
-      "url": "https://arxiv.org/abs/2612.45424",
-      "authors": "Hsuan-Chu Chen, Laura S. Herzog ほか"
+      "title": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+      "url": "https://arxiv.org/abs/2612.47306",
+      "authors": "Le Chang, Runzhou Tao"
     },
     {
-      "title": "QEDO: software for certified audits of decoder optimality",
-      "url": "https://arxiv.org/abs/2612.45429",
-      "authors": "David Dentelski"
+      "title": "Trace-speed metrology: measurement nonseparability and metrological entanglement in noisy two-qubit probes",
+      "url": "https://arxiv.org/abs/2612.47319",
+      "authors": "Hossein Rangani Jahromi, Elnaz Alizadeh ほか"
     },
     {
-      "title": "Symmetry constraints on non-Markovian master equations",
-      "url": "https://arxiv.org/abs/2612.45436",
-      "authors": "Alessandra Colla, Andrea Smirne"
+      "title": "When an Approximation Matches the Exact Result: Application of DDP Asymptotics to Solvable Two-State Quantum Models",
+      "url": "https://arxiv.org/abs/2612.47324",
+      "authors": "Aida Shiroyan, Nikolay V. Vitanov ほか"
     },
     {
-      "title": "Self-referenced phase correction for coherent beam combining with tapped light",
-      "url": "https://arxiv.org/abs/2612.45458",
-      "authors": "Mojdeh S. Najafabadi, Nikolay Kalinin ほか"
+      "title": "Linear Constraint Systems: Operator Satisfiability and Contextuality",
+      "url": "https://arxiv.org/abs/2612.47354",
+      "authors": "Samson Abramsky, Jennivine Chen"
     },
     {
-      "title": "Adapting Quantum Codes to New Errors",
-      "url": "https://arxiv.org/abs/2612.45463",
-      "authors": "Ning Bao, Christian Ferko ほか"
+      "title": "NP-Hardness of Choosing Optimal Gaussian Probe Light in Quantum Metrology",
+      "url": "https://arxiv.org/abs/2612.47362",
+      "authors": "K. Kalra, V. V. Kocharovsky"
     },
     {
-      "title": "Device-independent quantum key distribution secure against memory effects",
-      "url": "https://arxiv.org/abs/2612.45487",
-      "authors": "Martin Sandfuchs, Renato Renner"
+      "title": "Characterizing Conical Intersections in Water Beyond Energy Gaps with Quantum Algorithms",
+      "url": "https://arxiv.org/abs/2612.47369",
+      "authors": "Samir Belaloui, Nacer Eddine Belaloui ほか"
     }
   ]
 }
