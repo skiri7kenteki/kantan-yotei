@@ -1,59 +1,59 @@
 {
   "source": "arXiv quant-ph",
-  "date": "2026-12-31",
-  "fetchedAt": "2027-01-01T01:09:52+00:00",
-  "newCount": 93,
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-02T01:02:47+00:00",
+  "newCount": 108,
   "listUrl": "https://arxiv.org/list/quant-ph/new",
   "items": [
     {
-      "title": "The Spin-Geometry Theorem and a possibility for subquantum physics",
-      "url": "https://arxiv.org/abs/2612.47228",
-      "authors": "Nathan Cohen, Luis C. Barbado ほか"
+      "title": "MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift",
+      "url": "https://arxiv.org/abs/2612.49166",
+      "authors": "Takao Tomono, Kazuya Tsujimura ほか"
     },
     {
-      "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
-      "url": "https://arxiv.org/abs/2612.47232",
-      "authors": "Martin J. Uttendorfer, Marc Landmann ほか"
+      "title": "Universal work extraction for correlated quantum states on 1D spin chains",
+      "url": "https://arxiv.org/abs/2612.49181",
+      "authors": "Yuichi Mori, Kaito Watanabe ほか"
     },
     {
-      "title": "Entanglement crossover at the merging of imaginary Dirac points",
-      "url": "https://arxiv.org/abs/2612.47236",
-      "authors": "Francisco Salvado-Dias, Federico Roccati"
+      "title": "Precision bounds for the estimation of Gaussian measurements",
+      "url": "https://arxiv.org/abs/2612.49197",
+      "authors": "Shinnosuke Onishi, Aritra Das ほか"
     },
     {
-      "title": "Decoherence-free interactions between giant atoms in a cavity array beyond the Markov approximation",
-      "url": "https://arxiv.org/abs/2612.47289",
-      "authors": "Anah\\'i Olmedo-Rodr\\'iguez, Rosa Reyes ほか"
+      "title": "Why 2D topological phases are classified by anyons, up to invertible states",
+      "url": "https://arxiv.org/abs/2612.49215",
+      "authors": "Isaac Kim, Alexei Kitaev ほか"
     },
     {
-      "title": "A Shared-Memory Programming Model for Distributed Quantum Computing",
-      "url": "https://arxiv.org/abs/2612.47306",
-      "authors": "Le Chang, Runzhou Tao"
+      "title": "Quantum-Limited Polarimetric Detection of Fluctuating Targets Under Coherent-State Illumination",
+      "url": "https://arxiv.org/abs/2612.49244",
+      "authors": "Salman Liaquat"
     },
     {
-      "title": "Trace-speed metrology: measurement nonseparability and metrological entanglement in noisy two-qubit probes",
-      "url": "https://arxiv.org/abs/2612.47319",
-      "authors": "Hossein Rangani Jahromi, Elnaz Alizadeh ほか"
+      "title": "Coherent Free Energy Makes Quantum Synchronization a Thermodynamic Resource",
+      "url": "https://arxiv.org/abs/2612.49301",
+      "authors": "Nana Siddhartha"
     },
     {
-      "title": "When an Approximation Matches the Exact Result: Application of DDP Asymptotics to Solvable Two-State Quantum Models",
-      "url": "https://arxiv.org/abs/2612.47324",
-      "authors": "Aida Shiroyan, Nikolay V. Vitanov ほか"
+      "title": "Constraints on irreversibility-triggered wavefunction collapse from superconducting-qubit experiments",
+      "url": "https://arxiv.org/abs/2612.49323",
+      "authors": "Narasimha Murthy Pasupuleti"
     },
     {
-      "title": "Linear Constraint Systems: Operator Satisfiability and Contextuality",
-      "url": "https://arxiv.org/abs/2612.47354",
-      "authors": "Samson Abramsky, Jennivine Chen"
+      "title": "Self-Testing Dicke States from Two-Body Correlations",
+      "url": "https://arxiv.org/abs/2612.49339",
+      "authors": "Yunguang Han, Xingyuan Bu ほか"
     },
     {
-      "title": "NP-Hardness of Choosing Optimal Gaussian Probe Light in Quantum Metrology",
-      "url": "https://arxiv.org/abs/2612.47362",
-      "authors": "K. Kalra, V. V. Kocharovsky"
+      "title": "Provably Superpolynomial Quantum Speedup for Noisy Hidden Shift via Partial Trace Pauli Filtering",
+      "url": "https://arxiv.org/abs/2612.49354",
+      "authors": "Zhong-Xia Shang"
     },
     {
-      "title": "Characterizing Conical Intersections in Water Beyond Energy Gaps with Quantum Algorithms",
-      "url": "https://arxiv.org/abs/2612.47369",
-      "authors": "Samir Belaloui, Nacer Eddine Belaloui ほか"
+      "title": "Error Propagation in VQLS-Based Time Stepping for Nonlinear Differential Equations",
+      "url": "https://arxiv.org/abs/2612.49369",
+      "authors": "Narasimha Reddy Gosala"
     }
   ]
 }
